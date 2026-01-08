@@ -2,9 +2,8 @@
 name = "gaussian-splatting"
 version = "0.1.0"
 description = "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
-requires-python = ">=3.9,<3.13"
+#equires-python = ">=3.9,<3.13"
 dependencies = [
-    "torch>=2.1.0",
     "torchvision>=0.16.0",
     "torchaudio>=2.1.0",
     "setuptools>=61.0",
@@ -14,6 +13,7 @@ dependencies = [
     "plyfile",
     "opencv-python",
     "joblib",
+    "torch>=2.9.1",
 ]
 
 [project.optional-dependencies]
@@ -32,10 +32,10 @@ build-backend = "setuptools.build_meta"
 
 [[tool.uv.index]]
 name = "pytorch"
-url = "https://download.pytorch.org/whl/cu121"
+url = "https://download.pytorch.org/whl/cu129"
 explicit = true
 
 [tool.uv.sources]
-torch = { index = "pytorch" }
 torchvision = { index = "pytorch" }
 torchaudio = { index = "pytorch" }
+
